@@ -1,0 +1,9 @@
+{
+  "name": "Amerikano Okey İstatistikleri",
+  "short_name": "Okey İstatistik",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#111827",
+  "lang": "tr"
+}
